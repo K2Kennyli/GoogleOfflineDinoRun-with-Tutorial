@@ -1,0 +1,1 @@
+I was originally tasked with a Game Jam theme of "A break in time." One of the ideas I had was a sidescroller where you could shift time backwards a few instances to avoid hitting an obstacle. To build that, I realized I first needed to know how make a fully functioning sidescroller first. I opted to forego the game jam, and instead went through the tutorial.
