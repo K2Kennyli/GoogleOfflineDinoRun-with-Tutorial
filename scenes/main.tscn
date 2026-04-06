@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dg415hqefqn1m"]
+
+[ext_resource type="Script" uid="uid://bbvirxeuapre6" path="res://scripts/main.gd" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cv6ndg8rmmbb6" path="res://scenes/background.tscn" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dsegtgjmq3k6b" path="res://scenes/ground.tscn" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cfod388tkr4ll" path="res://scenes/dino.tscn" id="3_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://nb6r5go1tie5" path="res://scenes/canvas_layer.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://d0cyhgcpb1ggi" path="res://scenes/restart_screen.tscn" id="6_tefeu"]
+
+[node name="Main" type="Node" unique_id=2121784028]
+script = ExtResource("1_jyhfs")
+
+[node name="Background" parent="." unique_id=1265771760 instance=ExtResource("1_sugp2")]
+
+[node name="Ground" parent="." unique_id=142350175 instance=ExtResource("2_jyhfs")]
+position = Vector2(10, 0)
+
+[node name="Dino" parent="." unique_id=1893516237 instance=ExtResource("3_tbgi4")]
+position = Vector2(167, 485)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1423642077]
+position = Vector2(576, 324)
+
+[node name="CanvasLayer" parent="." unique_id=68556048 instance=ExtResource("5_tbgi4")]
+
+[node name="Restart Screen" parent="." unique_id=535182878 instance=ExtResource("6_tefeu")]
+process_mode = 2
